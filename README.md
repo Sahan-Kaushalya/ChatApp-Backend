@@ -1,6 +1,6 @@
-# Expenzo Backend
+# ChatApp Backend
 
-Expenzo Backend is a Java web application for user management and real-time chat. It provides multipart HTTP endpoints for registration and profile images, and a WebSocket endpoint for chat messages, friend lists, user profiles, presence, and unread/read status.
+ChatApp Backend is a Java web application for user management and real-time chat. It provides multipart HTTP endpoints for registration and profile images, and a WebSocket endpoint for chat messages, friend lists, user profiles, presence, and unread/read status.
 
 ## Features
 
